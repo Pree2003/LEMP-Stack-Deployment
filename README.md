@@ -92,6 +92,12 @@ The application components work together as follows:
 
 <img width="554" height="315" alt="image" src="https://github.com/user-attachments/assets/75cdf622-8669-423d-af0d-37a1914d2131" />
 
+<img width="324" height="70" alt="image" src="https://github.com/user-attachments/assets/258d33bf-b98c-464e-8ba6-a330f66057d9" />
+
+<img width="415" height="279" alt="image" src="https://github.com/user-attachments/assets/bd81d4bc-3149-4dc8-b61f-05f8e6327461" />
+
+<img width="358" height="89" alt="image" src="https://github.com/user-attachments/assets/165f15a3-b8ea-4b5d-870d-b04125d049bb" />
+
 
 Installed PHP-FPM and the MySQL integration package:
 
@@ -110,6 +116,13 @@ sudo apt install php-fpm php-mysql
 
 <img width="257" height="270" alt="image" src="https://github.com/user-attachments/assets/3d220e41-6bb5-4f8e-b0ee-5f2180825495" />
 
+<img width="416" height="193" alt="image" src="https://github.com/user-attachments/assets/dc3a9189-b482-4d8a-ac4e-1f9278b76e72" />
+
+<img width="416" height="497" alt="image" src="https://github.com/user-attachments/assets/ef3b0853-cc7b-4660-b130-c86f4362fab4" />
+
+<img width="416" height="488" alt="image" src="https://github.com/user-attachments/assets/1b7877fd-51db-479d-86c6-a9894af27107" />
+
+<img width="416" height="266" alt="image" src="https://github.com/user-attachments/assets/06778bbd-06c8-4a2f-b134-dcf20edf0e47" />
 
 - Created a `todo_list` table in `example_database`.
 - Inserted sample records into the table.

@@ -73,6 +73,13 @@ The application components work together as follows:
 
 <img width="609" height="362" alt="image" src="https://github.com/user-attachments/assets/ab908735-7595-438d-82da-cf1f72d3ba02" />
 
+<img width="415" height="376" alt="image" src="https://github.com/user-attachments/assets/02572575-29ab-4c89-929f-2d87d762ba6f" />
+
+<img width="415" height="161" alt="image" src="https://github.com/user-attachments/assets/d7d8f0a2-d12f-443c-a520-81d6ec8dbaf4" />
+
+
+<img width="369" height="79" alt="image" src="https://github.com/user-attachments/assets/226fb929-7d86-42ab-a75c-45432b103ea8" />
+
 
 - Installed the MySQL database server.
 - Accessed the MySQL command-line interface.

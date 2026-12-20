@@ -48,12 +48,18 @@ The application components work together as follows:
 
 <img width="553" height="450" alt="image" src="https://github.com/user-attachments/assets/666be861-842e-4c41-a6a2-2551e9b792e5" />
 
+<img width="400" height="141" alt="image" src="https://github.com/user-attachments/assets/bfc6b1c8-9577-48a4-af1b-c364fee6506a" />
 
 - Updated the Ubuntu package index.
 - Installed Nginx and verified that the service was running.
 - Created the project web directory:
 
-  ```bash
+<img width="416" height="176" alt="image" src="https://github.com/user-attachments/assets/a3835366-ded2-43e7-974d-431ef0cadd04" />
+
+<img width="415" height="244" alt="image" src="https://github.com/user-attachments/assets/167c63cf-2d83-4a06-832f-59531b291472" />
+
+
+   ```bash
   sudo mkdir /var/www/projectLEMP
   ```
 
@@ -61,6 +67,7 @@ The application components work together as follows:
 - Enabled the site and tested the configuration.
 - Verified that Nginx was listening on port 80.
 - Tested the web server using a browser and cURL.
+
 
 ### 3. Installing and Securing MySQL
 

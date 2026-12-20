@@ -1,6 +1,3 @@
-# LEMP-Stack-Deployment
-Hands-on deployment and configuration of a LEMP stack on an Ubuntu EC2 instance, integrating Nginx, MySQL, and PHP to serve dynamic web content and manage database records.
-
 # LEMP Stack Deployment on AWS EC2
 
 > Hands-on deployment and configuration of a LEMP stack on an Ubuntu EC2 instance, integrating Nginx, MySQL, and PHP to serve dynamic web content and manage database records.
@@ -10,6 +7,11 @@ Hands-on deployment and configuration of a LEMP stack on an Ubuntu EC2 instance,
 This project demonstrates the deployment of a LEMP stack environment on AWS EC2.
 
 LEMP is a web application stack consisting of Linux, Nginx, MySQL, and PHP. The project involved provisioning a Linux server, configuring the web server, installing the database system, integrating PHP-FPM, and verifying database connectivity.
+
+### Project architecture
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/2768b7f6-ba67-4757-96e4-dd2377ce2253" />
+
 
 ## Technologies Used
 
